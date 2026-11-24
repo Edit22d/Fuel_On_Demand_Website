@@ -1,0 +1,10 @@
+{
+  "description": "FuelOnDemand delivery service app that helps drivers request roadside fuel from delivery trucks or riders, with an easy-to-use, polished interface.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
