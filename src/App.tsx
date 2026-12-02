@@ -41,9 +41,9 @@ export default function App() {
     <div className="app-shell">
       <nav className="nav">
         <div className="wrap nav-inner">
-          <a href="#top" className="brand" aria-label="FuelOnDemand home">
+          <a href="#top" className="brand" aria-label="FuelUp">
             <img src="/assets/logo-emblem.png" alt="" />
-            <span>Fuel<span>On</span>Demand</span>
+            <span>Fuel<span>Up</span></span>
           </a>
           <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
             <a href="#how" onClick={() => setMenuOpen(false)}>How it works</a>
@@ -206,9 +206,9 @@ export default function App() {
 
       <footer>
         <div className="wrap footer-inner">
-          <a href="#top" className="brand"><img src="/assets/logo-emblem.png" alt=""/><span>Fuel<span>On</span>Demand</span></a>
+          <a href="#top" className="brand"><img src="/assets/logo-emblem.png" alt=""/><span>Fuel<span>Up</span></span></a>
           <p>Fuel at your convenience. Anytime, anywhere.</p>
-          <span>© 2026 FuelOnDemand</span>
+          <span>© 2026 FuelUp</span>
         </div>
       </footer>
     </div>
